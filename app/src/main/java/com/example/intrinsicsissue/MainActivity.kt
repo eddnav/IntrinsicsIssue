@@ -38,6 +38,7 @@ class MainActivity : ComponentActivity() {
                         verticalArrangement = Arrangement.spacedBy(16.dp),
                     ) {
                         Parent()
+                        Text("Type here a long string until it you endless loop into an ANR. This happens on anything Compose 1.9.0, so BOM 2025.08.xx and up. It works as expected in prior versions.")
                     }
                 }
             }
